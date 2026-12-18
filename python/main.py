@@ -1,7 +1,8 @@
 """
-CSD Notlari
+CSD Notları
 """
 
-sehirler = ["ankara", "istanbul", "izmir"]
-buyuk = list(map(str.upper, sehirler))  # ['ANKARA', 'İSTANBUL', 'İZMİR']
-print(buyuk)
+import calendar
+
+cal = calendar.TextCalendar()
+cal.prmonth(1985,7)
