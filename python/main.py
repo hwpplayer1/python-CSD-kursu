@@ -2,8 +2,9 @@
 CSD Notlari
 """
 
-a = [1,2,3,4,5,6,7,8,9,10]
+def topla(a, b=0):
+    """İki sayıyı toplar; b verilmezse 0 alır."""
+    return a + b
 
-for i in a:
-    print(i, end=' ')
-    
+sonuc = topla(3, 5)  # 8
+print(sonuc)
