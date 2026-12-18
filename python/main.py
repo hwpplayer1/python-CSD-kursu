@@ -1,1 +1,8 @@
-print("CSD 2027")
+"""
+CSD Notlari
+"""
+
+a = 10
+print(a)
+a = 'ali'
+print(a)
