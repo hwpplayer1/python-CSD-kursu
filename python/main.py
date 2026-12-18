@@ -2,5 +2,6 @@
 CSD Notlari
 """
 
-s = input('Enter a name: ')
-print(s)
+r = range(10)
+a = list(r)
+print(a)
