@@ -2,6 +2,9 @@
 CSD Notlari
 """
 
-r = range(10)
-a = list(r)
-print(a)
+i = 10
+while i:
+    print(i, end=' ')
+    i -= 1
+else:
+    print("\nexit value:", i)
